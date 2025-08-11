@@ -57,16 +57,8 @@ Sets up a Streamlit environment and exposes it online using Ngrok for public acc
 
 ---
 
-## 🔄 System Flow
-
-```mermaid
-flowchart LR
-    A[JSON Data] --> B[Groq API Classification]
-    B --> C[Structured JSON]
-    C --> D[Neo4j Knowledge Graph]
-    D --> E[Streamlit App UI]
-
 🚀 **How to use**
+
 1. Build the Knowledge Graph
 Open and run IndustryLevelKG.ipynb.
 
