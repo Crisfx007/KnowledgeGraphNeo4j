@@ -1,0 +1,52 @@
+[
+    {
+        "id": "NEWS001",
+        "title": "Zomato Partners with IPL for Exclusive Food Deals",
+        "content": "Zomato has announced a partnership with the Indian Premier League (IPL) to offer exclusive food deals during matches. Fans can use code IPL2025 for 20% off. The collaboration aims to enhance the match-watching experience with quick deliveries.",
+        "publication_date": "23-03-2025 08:00:00",
+        "url": "https://news.com/zomato-ipl-partnership",
+        "publisher": "FoodTech Times",
+        "author": "Ravi Sharma",
+        "created_at": "2025-03-23 09:00:00"
+    },
+    {
+        "id": "NEWS002",
+        "title": "Zomato Faces Customer Complaints Over Delivery Delays",
+        "content": "Zomato is under fire for repeated delivery delays in major cities. Customers have taken to social media to express frustration, with some calling the service unreliable. Zomato has promised to address the issue with new logistics partners.",
+        "publication_date": "24-03-2025 10:00:00",
+        "url": "https://news.com/zomato-delivery-complaints",
+        "publisher": "India Business News",
+        "author": "Priya Menon",
+        "created_at": "2025-03-24 11:00:00"
+    },
+    {
+        "id": "NEWS003",
+        "title": "Deepinder Goyal Lauded for Zomato’s Q1 2025 Growth",
+        "content": "Zomato’s CEO Deepinder Goyal has been praised for the company’s strong Q1 2025 performance, with a 30% revenue increase. Analysts credit Goyal’s innovative strategies for outpacing competitors like Swiggy.",
+        "publication_date": "25-03-2025 12:00:00",
+        "url": "https://news.com/zomato-q1-growth",
+        "publisher": "TechCrunch India",
+        "author": "Vikas Patel",
+        "created_at": "2025-03-25 13:00:00"
+    },
+    {
+        "id": "NEWS004",
+        "title": "Zomato Launches Eco-Friendly Packaging Initiative",
+        "content": "Zomato has introduced eco-friendly packaging across its delivery services, aiming to reduce plastic waste. The move has been praised by environmentalists, though some question its scalability.",
+        "publication_date": "26-03-2025 09:00:00",
+        "url": "https://news.com/zomato-eco-packaging",
+        "publisher": "Green Living Magazine",
+        "author": "Anita Rao",
+        "created_at": "2025-03-26 10:00:00"
+    },
+    {
+        "id": "NEWS005",
+        "title": "Zomato vs Swiggy: Who’s Winning the Food Delivery Race?",
+        "content": "A new report compares Zomato and Swiggy’s market share in India’s food delivery sector. Zomato leads in urban areas, while Swiggy dominates smaller cities. Both companies are innovating to capture more customers.",
+        "publication_date": "27-03-2025 11:00:00",
+        "url": "https://news.com/zomato-vs-swiggy",
+        "publisher": "Business Today",
+        "author": "Suresh Kumar",
+        "created_at": "2025-03-27 12:00:00"
+    }
+]

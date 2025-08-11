@@ -1,0 +1,47 @@
+[
+    {
+        "id": "FIN001",
+        "metric": "Share Price",
+        "value": 150.25,
+        "unit": "INR",
+        "date": "23-03-2025",
+        "report_type": "Daily",
+        "created_at": "2025-03-23 17:00:00"
+    },
+    {
+        "id": "FIN002",
+        "metric": "Revenue",
+        "value": 5000000000,
+        "unit": "INR",
+        "date": "Q1 2025",
+        "report_type": "Quarterly",
+        "created_at": "2025-03-24 10:00:00"
+    },
+    {
+        "id": "FIN003",
+        "metric": "Net Profit",
+        "value": 750000000,
+        "unit": "INR",
+        "date": "Q1 2025",
+        "report_type": "Quarterly",
+        "created_at": "2025-03-25 11:00:00"
+    },
+    {
+        "id": "FIN004",
+        "metric": "Share Price",
+        "value": 152.50,
+        "unit": "INR",
+        "date": "24-03-2025",
+        "report_type": "Daily",
+        "created_at": "2025-03-24 17:00:00"
+    },
+    {
+        "id": "FIN005",
+        "metric": "Operating Expenses",
+        "value": 3000000000,
+        "unit": "INR",
+        "date": "Q1 2025",
+        "report_type": "Quarterly",
+        "created_at": "2025-03-26 12:00:00"
+    }
+]
